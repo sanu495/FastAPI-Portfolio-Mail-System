@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 20px auto;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .header {
+            background-color: #2c3e50;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .footer {
+            background-color: #f9f9f9;
+            padding: 20px;
+            font-size: 12px;
+            color: #777;
+            border-top: 1px solid #eee;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #3498db;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            color: #3498db;
+            text-decoration: none;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Thank You for Reaching Out!</h1>
+        </div>
+        <div class="content">
+            <p>Hi {{title}}<strong>{{ name }}</strong>,</p>
+            <p>Thank you for contacting me. I've received your message regarding <strong></strong> and I
+                appreciate you taking the time to write in.{{message_to}}</p>
+            <p>I usually respond within 24–48 hours. In the meantime, feel free to check out my latest projects on
+                GitHub or connect with me on LinkedIn. and I attached My Resume you can findout in Down</p>
+            <a href="https://sanu495.github.io/My-Portfolio/" class="button">View My Portfolio</a>
+        </div>
+        <div class="footer">
+            <p>Best Regards,</p>
+            <strong>Sanoop A</strong><br>
+            Phone: 9150348179<br>
+            Email: sanoops658@gmail.com<br><br>
+            <div class="social-links">
+                <a href="https://github.com/sanu495">GitHub</a> |
+                <a href="https://linkedin.com/in/sanoop-sanu658/">LinkedIn</a>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

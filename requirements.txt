@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlmodel
+pydantic
+jinja2
+fastapi-mail
+python-multipart
+dotenv
